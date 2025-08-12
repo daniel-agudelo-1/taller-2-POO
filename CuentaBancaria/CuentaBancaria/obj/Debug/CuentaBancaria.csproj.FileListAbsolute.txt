@@ -1,0 +1,8 @@
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\CuentaBancaria\CuentaBancaria\bin\Debug\CuentaBancaria.exe.config
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\CuentaBancaria\CuentaBancaria\bin\Debug\CuentaBancaria.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\CuentaBancaria\CuentaBancaria\bin\Debug\CuentaBancaria.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\CuentaBancaria\CuentaBancaria\obj\Debug\CuentaBancaria.csproj.AssemblyReference.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\CuentaBancaria\CuentaBancaria\obj\Debug\CuentaBancaria.csproj.CoreCompileInputs.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\CuentaBancaria\CuentaBancaria\obj\Debug\CuentaBancaria.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\CuentaBancaria\CuentaBancaria\obj\Debug\CuentaBancaria.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\CuentaBancaria\CuentaBancaria\obj\Debug\CuentaBancaria.exe.config

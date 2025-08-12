@@ -1,0 +1,7 @@
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\tamasCShatp\Racional\Racional\bin\Debug\Racional.exe.config
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\tamasCShatp\Racional\Racional\bin\Debug\Racional.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\tamasCShatp\Racional\Racional\bin\Debug\Racional.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\tamasCShatp\Racional\Racional\obj\Debug\Racional.csproj.AssemblyReference.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\tamasCShatp\Racional\Racional\obj\Debug\Racional.csproj.CoreCompileInputs.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\tamasCShatp\Racional\Racional\obj\Debug\Racional.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\tamasCShatp\Racional\Racional\obj\Debug\Racional.pdb

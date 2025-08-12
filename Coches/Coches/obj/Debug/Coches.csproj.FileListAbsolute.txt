@@ -1,0 +1,7 @@
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\Coches\Coches\obj\Debug\Coches.csproj.AssemblyReference.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\Coches\Coches\obj\Debug\Coches.csproj.CoreCompileInputs.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\Coches\Coches\bin\Debug\Coches.exe.config
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\Coches\Coches\bin\Debug\Coches.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\Coches\Coches\bin\Debug\Coches.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\Coches\Coches\obj\Debug\Coches.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller2\Coches\Coches\obj\Debug\Coches.pdb
